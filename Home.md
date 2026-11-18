@@ -1,4 +1,4 @@
-# GitVerse — GitHub Achievement Intelligence Platform
+# GitVerse - GitHub Achievement Intelligence Platform
 
 > **Deterministic Milestone Visibility & Real-Time Achievement Verification.**  
 > Know exactly where you stand. Turn opaque GitHub badges into actionable, quantified developer milestones.
